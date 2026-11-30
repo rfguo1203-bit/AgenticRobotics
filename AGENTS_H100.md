@@ -17,7 +17,7 @@ H100服务器Agent 是**环境适配、运行验证和小规模热修复执行�
 
 禁止：
 
-- `git push`、`git commit`、`git rebase` 或修改 Git 历史；
+- `git push`、`git rebase` 或修改 Git 历史；`git commit` 仅限 `scripts_h100/` 目录内的修改；
 - 长期维护只在 H100服务器存在的源码；
 - 超预算开发、重构或批量修改；
 - 修改成功判据、吞异常、隐藏失败或伪造结果；
