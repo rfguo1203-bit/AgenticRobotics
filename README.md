@@ -35,6 +35,12 @@ git submodule update --init --recursive
 
 子模块使用 SSH 地址，执行上述命令前需要为开发机或 H100服务器配置可用的 GitHub SSH 密钥。
 
+## PEAR 2B SFT 训练
+
+训练、评估与 LoRA 导出见 [PEAR SFT 使用文档](src/pear/examples/sft/README.md)。
+其中「50:50 机器人轨迹 + Fast-RUA 通用 VQA 联合 SFT」一节介绍通用数据下载、混合采样、
+预检及全参/LoRA 训练；设置 `GENERAL_DATA` 开启混训。
+
 ## 开发机开发与子模块提交
 
 根仓库中的文档、配置和应用层代码按普通 Git 流程提交。修改 `src/pear` 或 `src/curobo` 时，需要先提交并推送子模块，再更新根仓库记录的子模块版本。
